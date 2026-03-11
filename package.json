@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/keenanmacneill/cookies-challenge#readme",
   "dependencies": {
+    "cookie": "^1.1.1",
     "cookie-parser": "^1.4.7",
     "express": "^5.2.1",
     "node": "^22.22.1",

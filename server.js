@@ -17,6 +17,7 @@ app.post("/login", (req, res) => {
 });
 
 app.get("/hello", (req, res) => {
+  console.log(req.cookies);
   const { name } = req.cookies;
 
   if (name) {
